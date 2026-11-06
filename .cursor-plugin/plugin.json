@@ -1,0 +1,26 @@
+{
+  "name": "brionic-payments",
+  "version": "1.0.0",
+  "description": "Accept non-custodial crypto payments from Cursor: create invoices, payment links, charges and x402 pay-per-call endpoints in Bitcoin, XRP, USDC, RLUSD, XLM, SOL and SUI. Payments settle on-chain to your own wallet; Brionic never holds the money. Sign in with OAuth; test mode works on every plan.",
+  "author": {
+    "name": "Brionic Security",
+    "email": "support@brionicsecurity.com"
+  },
+  "homepage": "https://pay.brionicsecurity.com",
+  "repository": "https://github.com/brian0h3c/brionic-payments-cursor-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "payments",
+    "crypto",
+    "bitcoin",
+    "xrp",
+    "usdc",
+    "invoicing",
+    "x402",
+    "non-custodial",
+    "pos",
+    "brionic"
+  ],
+  "logo": "assets/logo.svg"
+}

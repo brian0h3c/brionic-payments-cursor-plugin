@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "brionic-payments": {
+      "url": "https://pay.brionicsecurity.com/mcp"
+    }
+  }
+}
