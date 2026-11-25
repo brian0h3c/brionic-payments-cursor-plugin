@@ -1,5 +1,7 @@
 # Brionic Payments for Cursor
 
+[![Brionic Payments MCP connector](https://glama.ai/mcp/connectors/com.brionicsecurity.pay/payments/badges/score.svg)](https://glama.ai/mcp/connectors/com.brionicsecurity.pay/payments)
+
 Accept **non-custodial crypto payments** from Cursor. Create invoices, charges, reusable payment links, customers, refunds, and **x402** pay-per-call endpoints in **Bitcoin, XRP, USDC, RLUSD, XLM, SOL, and SUI**. Settlements go **straight to your own wallet** — Brionic never holds funds.
 
 - Product: [pay.brionicsecurity.com](https://pay.brionicsecurity.com)
