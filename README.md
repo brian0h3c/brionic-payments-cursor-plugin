@@ -9,7 +9,7 @@ Accept **non-custodial crypto payments** from Cursor. Create invoices, charges, 
 - Docs: [API & webhooks](https://pay.brionicsecurity.com/docs) · [MCP guide](https://pay.brionicsecurity.com/mcp) · [Developers](https://pay.brionicsecurity.com/developers)
 - Privacy Policy: https://pay.brionicsecurity.com/privacy
 - Terms of Service: https://pay.brionicsecurity.com/terms
-- Support: support@brionicsecurity.com
+- Support: payments@brionicx.com
 - Operator: **Brionic Security LLC** (United States)
 
 ## What’s in this plugin
@@ -121,7 +121,7 @@ Copy this folder to `~/.cursor/plugins/local/brionic-payments` and reload Cursor
 
 ## Support
 
-Email **support@brionicsecurity.com** · Status: https://pay.brionicsecurity.com/status
+Email **payments@brionicx.com** · Status: https://pay.brionicsecurity.com/status
 
 ## License
 
